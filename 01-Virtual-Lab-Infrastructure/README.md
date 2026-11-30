@@ -21,7 +21,7 @@ VirtualBox; Windows Server 2025; Windows 11
 - [X] Added screenshots of HR PC01 sedttings
       
 
-## Evidenc## Technical Challenge — Incorrect Windows Server ISO
+## Technical Challenge — Incorrect Windows Server ISO
 
 ### Problem
 During the initial deployment of my virtual lab, I encountered Windows Server installation media that would not boot correctly.
