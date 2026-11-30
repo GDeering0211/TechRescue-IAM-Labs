@@ -18,7 +18,8 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
 
 ## Validation and evidence
 
-- [ ] Add dated, sanitized screenshots or command output.
+- [ ] Server Manager Dashboard
+- [ ] 
 - [ ] Confirm the current environment still matches these notes.
 - [ ] Describe the test performed and its observed result.
 
