@@ -18,6 +18,8 @@ VirtualBox; Windows Server 2025; Windows 11
 ## Validation and evidence
 
 - [X] Added screenshots of DC01 Active Directory server settings
+- [ ] <img width="1910" height="986" alt="TR DC-01-AD" src="https://github.com/user-attachments/assets/40e6362f-e9a4-49fc-a562-b835a03bb6ae" />
+
 - [X] Added screenshots of HR PC01 sedttings
       
 
