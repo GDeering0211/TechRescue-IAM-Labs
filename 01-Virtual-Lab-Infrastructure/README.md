@@ -41,7 +41,7 @@ Successfully established the Windows Server virtual environment for my enterpris
 - Investigate the root cause before rebuilding a virtual machine.
 
 ### What I learned
-Similar looking files are not the same. Paying attention to detail matters. Verify the correct type of file is being used. Setbacks happen, stay calm and research the mistake, and correct it.
+Similar looking files are not the same. Paying attention to detail matters. Verify the correct type of file being used. Setbacks happen, stay calm and research the mistake, and correct it.
 
 
 
