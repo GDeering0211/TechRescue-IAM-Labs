@@ -40,28 +40,12 @@ Successfully established the Windows Server virtual environment for my enterpris
 - Understand the difference between bootable ISO images and supplemental packages.
 - Investigate the root cause before rebuilding a virtual machine.
 
-### Skills Demonstrated
-Virtualization, operating system deployment, root cause analysis, and technical troubleshooting.e to collect / next steps
+### What I learned
+Similar looking files are not the same. Paying attention to detail matters. Verify the correct type of file is being used. Setbacks happen, stay calm and research the mistake, and correct it.
 
-- Add a sanitized VirtualBox VM overview.
-- Document VM network adapter modes and resource allocations after checking the current configuration.
 
-## Troubleshooting notes
-
-**Issue:** _Describe an actual problem encountered._
-
-**Investigation:** _Commands, checks, or hypotheses used._
-
-**Resolution:** _What changed, if anything._
-
-**Verification:** _How the result was confirmed._
-
-## What I learned
-
-_Write 3–5 sentences in your own words about the skills practiced and their relevance to IAM operations._
 
 ## Recruiter takeaway
 
-This lab area demonstrates foundational experience relevant to identity administration, enterprise Windows support, and documented troubleshooting. It does not represent production IAM experience.
-
+This lab area demonstrates foundational experience relevant to identity administration, enterprise Windows support, and documented troubleshooting.
 [← Back to portfolio](../README.md)
