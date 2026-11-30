@@ -10,7 +10,7 @@ Built a virtualized Windows Server and Windows 11 environment using Oracle Virtu
 
 VirtualBox; Windows Server 2025; Windows 11
 
-## Work documented so far
+## Work documented
 
 - Deployed Windows Server 2025 in a virtual lab.
 - Prepared a Windows 11 workstation for domain-based testing.
