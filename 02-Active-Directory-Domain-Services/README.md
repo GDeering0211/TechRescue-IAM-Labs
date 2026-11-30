@@ -21,7 +21,11 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
 - [ ] Server Manager Dashboard
 - <img width="1042" height="777" alt="Server Mgmt Dashboard" src="https://github.com/user-attachments/assets/aa2b8690-842f-4ef5-84c7-8432cdd4c3f0" />
 
-- [ ] Confirm the current environment still matches these notes.
+- [ ] Server Network configuration
+-  <img width="1066" height="777" alt="Techrescue under DC01" src="https://github.com/user-attachments/assets/1168145f-363a-4a45-b8f4-e6b29e0a0193" />
+- <img width="1020" height="737" alt="Techrescue under DC01-2" src="https://github.com/user-attachments/assets/84c1cb24-d031-4d32-8393-db542fe4fc10" />
+- <img width="1012" height="742" alt="Techrescue under DC01-3" src="https://github.com/user-attachments/assets/75a3fa22-9fca-4d19-8f85-3b324304317a" />
+
 - [ ] Describe the test performed and its observed result.
 
 ## Evidence to collect / next steps
