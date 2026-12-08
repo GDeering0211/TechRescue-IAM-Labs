@@ -21,7 +21,6 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
 - [ ] Server Manager Dashboard
 - <img width="1042" height="777" alt="Server Mgmt Dashboard" src="https://github.com/user-attachments/assets/aa2b8690-842f-4ef5-84c7-8432cdd4c3f0" />
 
-- [ ] Server Network configuration
 - [ ] Configured Windows Server 2025 Standard Evaluation with the following settings:
 
 - Server name: DC01
