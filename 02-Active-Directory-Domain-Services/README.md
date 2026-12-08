@@ -1,6 +1,6 @@
 # Active Directory Domain Services
 
-**Status:** FOUNDATIONAL WORK COMPLETED — EVIDENCE TO BE ADDED
+**Status:** FOUNDATIONAL WORK COMPLETED — EVIDENCE ADDED
 
 ## Objective
 
