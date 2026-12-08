@@ -41,9 +41,10 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
 - Created a test employee account, Angela Brooks, within the Human Resources organizational unit.
   <img width="1042" height="767" alt="ADUC-HR-Users-Angela-Brooks" src="https://github.com/user-attachments/assets/5b6729c9-f5ca-48f6-b8e9-10b24a42d2db" />
 ## Security Group Membership Verification 
+- Verified that the test employee Angela Brooks, located in the Human Resources Organizational Unit (OU), is a member of the GG-HR-Users Global Security Group.
   <img width="1070" height="777" alt="ADUC-Group-Membership-Angela-Brooks" src="https://github.com/user-attachments/assets/ebae3bf5-7faa-4479-bab9-786ab48e12e4" />
 
-Verified that the test employee Angela Brooks, located in the Human Resources Organizational Unit (OU), is a member of the GG-HR-Users Global Security Group.
+
 ## Troubleshooting notes
 
 **Issue:** _Describe an actual problem encountered._
