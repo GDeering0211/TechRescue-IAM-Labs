@@ -41,7 +41,8 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
 - ADUC screenshot showing OU structure and groups.
   <img width="1065" height="756" alt="ADUC-OU-Structure" src="https://github.com/user-attachments/assets/0f4ee6c9-5673-4172-ac98-689f0872f9d2" />
 - Created a test employee account, Angela Brooks, within the Human Resources organizational unit.
-  
+  <img width="1042" height="767" alt="ADUC-HR-Users-Angela-Brooks" src="https://github.com/user-attachments/assets/5b6729c9-f5ca-48f6-b8e9-10b24a42d2db" />
+ 
 ## Troubleshooting notes
 
 **Issue:** _Describe an actual problem encountered._
