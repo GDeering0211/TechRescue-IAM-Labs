@@ -19,7 +19,7 @@ VirtualBox; Windows Server 2025; Windows 11
 
 - [X] Screenshot of DC01 Active Directory server settings
 - [ ] <img width="1910" height="986" alt="TR DC-01-AD" src="https://github.com/user-attachments/assets/40e6362f-e9a4-49fc-a562-b835a03bb6ae" />
-- [X] Screenshot of HR PC01 sedttings
+- [X] Screenshot of HR PC01 settings
 - [ ] <img width="1912" height="1122" alt="HR-PC01" src="https://github.com/user-attachments/assets/11265fae-0d72-4902-9e85-563800dc198a" />
 - [X] Screenshot of DC01 Active Directory Basic settings
 - [ ] <img width="1907" height="1132" alt="DC01_Settings1" src="https://github.com/user-attachments/assets/fe6dc4bd-845c-4e67-9af7-1a7640278251" />
