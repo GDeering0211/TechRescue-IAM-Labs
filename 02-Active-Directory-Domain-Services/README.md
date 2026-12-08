@@ -18,10 +18,10 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
 
 ## Validation and evidence
 
-- [ ] Server Manager Dashboard
+- Server Manager Dashboard
  <img width="1042" height="777" alt="Server Mgmt Dashboard" src="https://github.com/user-attachments/assets/aa2b8690-842f-4ef5-84c7-8432cdd4c3f0" />
 
-- [ ] Configured Windows Server 2025 Standard Evaluation with the following settings:
+- Configured Windows Server 2025 Standard Evaluation with the following settings:
 
 - Server name: DC01
 - Domain: techrescue.local
@@ -34,7 +34,7 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
  <img width="1020" height="737" alt="Techrescue under DC01-2" src="https://github.com/user-attachments/assets/84c1cb24-d031-4d32-8393-db542fe4fc10" />
  <img width="1012" height="742" alt="Techrescue under DC01-3" src="https://github.com/user-attachments/assets/75a3fa22-9fca-4d19-8f85-3b324304317a" />
 
-- [ ] Describe the test performed and its observed result.
+- Describe the test performed and its observed result.
 
 ## Evidence to collect / next steps
 
