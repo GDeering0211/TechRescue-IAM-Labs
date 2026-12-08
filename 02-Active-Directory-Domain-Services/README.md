@@ -10,7 +10,7 @@ Deployed AD DS and established a lab Active Directory domain.
 
 Windows Server 2025; AD DS; Active Directory Users and Computers
 
-## Work documented so far
+## Work Documented
 
 - Established the `techrescue.local` domain.
 - Administered organizational units (OUs), user accounts, security groups, and computer objects through ADUC.
