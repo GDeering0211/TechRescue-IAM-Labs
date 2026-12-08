@@ -34,9 +34,7 @@ Windows Server 2025; AD DS; Active Directory Users and Computers
  <img width="1020" height="737" alt="Techrescue under DC01-2" src="https://github.com/user-attachments/assets/84c1cb24-d031-4d32-8393-db542fe4fc10" />
  <img width="1012" height="742" alt="Techrescue under DC01-3" src="https://github.com/user-attachments/assets/75a3fa22-9fca-4d19-8f85-3b324304317a" />
 
-- Describe the test performed and its observed result.
-
-## Evidence to collect / next steps
+## ADUC Evidence
 
 - ADUC screenshot showing OU structure and groups.
   <img width="1065" height="756" alt="ADUC-OU-Structure" src="https://github.com/user-attachments/assets/0f4ee6c9-5673-4172-ac98-689f0872f9d2" />
