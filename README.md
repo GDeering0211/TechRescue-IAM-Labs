@@ -1,6 +1,27 @@
 # TechRescue IAM Labs
 
 **Hands-on Windows Server, Active Directory, and Identity & Access Management portfolio**
+## Project Status
+
+**Initial Release v1.0 | Actively Maintained**
+
+Three of seven lab sections completed.
+
+| Lab Section | Status |
+|---|---|
+| [01 - Virtual Lab Infrastructure](./01-Virtual-Lab-Infrastructure) | ✅ Completed |
+| [02 - Active Directory Domain Services](./02-Active-Directory-Domain-Services) | ✅ Completed |
+| [03 - DNS and Domain Join](./03-DNS-and-Domain-Join) | ✅ Initial Milestone Completed |
+| [04 - Identity Lifecycle Management](./04-Identity-Lifecycle-Management) | 🟡 Up Next |
+| [05 - Group Policy and Security](./05-Group-Policy-and-Security) | ⚪ Planned |
+| [06 - Troubleshooting and Validation](./06-Troubleshooting-and-Validation) | 🟡 Ongoing |
+| [07 - IAM Future Projects](./07-IAM-Future-Projects) | ⚪ Planned |
+
+**Last updated:** December 8, 2026
+
+> Initial infrastructure and domain configuration milestones
+> are complete. Secure channel and DNS troubleshooting
+> remain under investigation.
 
 ## About this portfolio
 
