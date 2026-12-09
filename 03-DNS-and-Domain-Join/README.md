@@ -58,6 +58,32 @@ The workstation is configured to use DC01 as its DNS server, supporting internal
 
 **Result:** Confirmed the employee's domain identity within Windows Settings and verified the workstation's internal DNS configuration.
 
+### Domain User Authentication and DNS Validation
+
+Verified the Windows 11 workstation identity, domain user session,
+domain membership, and configured logon server using Windows
+command-line utilities.
+
+- Workstation: HR-PC01
+- Domain user: TECHRESCUE\abrooks
+- Active Directory domain: techrescue.local
+- Reported logon server: DC01
+- DNS resolution: DC01.techrescue.local resolved to 192.168.56.10
+  following an initial DNS timeout.
+
+<img width="1046" height="697" alt="CMD Proof1" src="https://github.com/user-attachments/assets/31253c48-220b-47d5-a170-78bcc8121797" />
+
+### Network Configuration
+
+Validated the workstation's IPv4 addressing, DHCP configuration,
+DNS server assignment, and domain DNS suffix.
+
+- Client IP: 192.168.56.101/24
+- DHCP server: 192.168.56.100
+- DNS server: 192.168.56.10
+- Domain DNS suffix: techrescue.local
+<img width="716" height="542" alt="CMD Proof2" src="https://github.com/user-attachments/assets/df5d6c40-909b-4eab-bbf9-d5a4141e282f" />
+
 
 ## Evidence to collect / next steps
 
